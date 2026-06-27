@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>집중 타자 연습</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app-container">
+      <div id="default-text-info">
+        <strong>기본 연습 문장:</strong>
+        <span id="target-full-text">울릉도 동남쪽 독도는 한국땅 여기물은 동래다</span>
+      </div>
+
+      <div id="jaso-container">
+        <div id="jaso-box"></div>
+      </div>
+
+      <div id="word-box">첫 어절</div>
+
+      <div id="stats">속도: <span id="cpm">0</span> CPM</div>
+      <input type="text" id="input-area" placeholder="여기에 바로 타이핑을 시작하세요..." />
+      <button id="paste-btn">다른 텍스트 붙여넣기</button>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
